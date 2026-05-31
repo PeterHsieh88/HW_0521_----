@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      console.log("十二生肖排序(自訂排序):");
+      console.log("將:鼠,雞,猴,龍,馬依據十二生肖排序順序進行遞增排序:");
+      const Zodiac = ["鼠","牛","虎","兔","龍","蛇","馬","羊","猴","雞","狗","豬"]
+      const zoo = ["鼠", "雞", "猴", "龍", "馬"];
+      const zoo2 = zoo.sort((a,b)=>Zodiac.indexOf(a)-Zodiac.indexOf(b))
+      console.log(zoo2)
+    </script>
+  </body>
+</html>
